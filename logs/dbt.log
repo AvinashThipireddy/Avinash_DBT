@@ -1,0 +1,96 @@
+[0m10:26:09.829199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9F8F6F6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9F9470D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9F8F6C320>]}
+
+
+============================== 10:26:10.637114 | 7d9da8f0-12c2-42b8-b4ca-f8b35d6b2f74 ==============================
+[0m10:26:10.637114 [info ] [MainThread]: Running with dbt=1.11.8
+[0m10:26:10.642110 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\avina\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:26:14.887130 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\avina\.dbt
+[0m10:28:33.400079 [debug] [MainThread]: Starter project path: C:\Users\avina\Downloads\Avinash_DBT_Tutorial\.venv\Lib\site-packages\dbt\include\starter_project
+[0m10:28:33.477030 [info ] [MainThread]: 
+Your new dbt project "Avinash_dbt_tutorials" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:28:33.482029 [info ] [MainThread]: Setting up your profile.
+[0m10:29:41.873104 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m10:29:41.874104 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m10:29:41.874104 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m10:41:36.804988 [info ] [MainThread]: Profile Avinash_dbt_tutorials written to C:\Users\avina\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:41:36.811982 [debug] [MainThread]: Command `dbt init` succeeded at 10:41:36.811982 after 927.31 seconds
+[0m10:41:36.813982 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9F8E192E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F988CA8BC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F988313D70>]}
+[0m10:41:36.815979 [debug] [MainThread]: Flushing usage events
+[0m10:41:38.700376 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:44:17.367085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BFE20B8F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BFE0EE8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BFDFE60F0>]}
+
+
+============================== 10:44:17.379374 | 654557f1-cf6e-49cb-8edb-2d37356cbe99 ==============================
+[0m10:44:17.379374 [info ] [MainThread]: Running with dbt=1.11.8
+[0m10:44:17.381374 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\avina\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:44:17.521561 [info ] [MainThread]: dbt version: 1.11.8
+[0m10:44:17.523562 [info ] [MainThread]: python version: 3.12.10
+[0m10:44:17.524560 [info ] [MainThread]: python path: C:\Users\avina\Downloads\Avinash_DBT_Tutorial\.venv\Scripts\python.exe
+[0m10:44:17.526558 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m10:44:24.305611 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m10:44:24.306610 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m10:44:24.307609 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m10:44:32.586885 [info ] [MainThread]: Using profiles dir at C:\Users\avina\.dbt
+[0m10:44:32.589883 [info ] [MainThread]: Using profiles.yml file at C:\Users\avina\.dbt\profiles.yml
+[0m10:44:32.594891 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\avina\Downloads\Avinash_DBT_Tutorial\dbt_project.yml
+[0m10:44:32.600878 [info ] [MainThread]: adapter type: databricks
+[0m10:44:32.604878 [info ] [MainThread]: adapter version: 1.10.9
+[0m10:44:32.614869 [info ] [MainThread]: Configuration:
+[0m10:44:32.618867 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:44:32.626862 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m10:44:32.633858 [info ] [MainThread]: Required dependencies:
+[0m10:44:32.637855 [debug] [MainThread]: Executing "git --help"
+[0m10:44:33.123555 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:44:33.128552 [debug] [MainThread]: STDERR: "b''"
+[0m10:44:33.132549 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:44:33.139545 [info ] [MainThread]: Connection:
+[0m10:44:33.169528 [info ] [MainThread]:   host: dbc-57690d48-00e6.cloud.databricks.com
+[0m10:44:33.178522 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/9db814b5d95c2a5b
+[0m10:44:33.201507 [info ] [MainThread]:   catalog: avinash_dbt
+[0m10:44:33.209501 [info ] [MainThread]:   schema: default
+[0m10:44:33.219496 [info ] [MainThread]: Registered adapter: databricks=1.10.9
+[0m10:44:34.729483 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m10:44:34.730482 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m10:44:34.731482 [debug] [MainThread]: Using databricks connection "debug"
+[0m10:44:34.732481 [debug] [MainThread]: On debug: select 1 as id
+[0m10:44:34.733481 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:44:37.819385 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f13bae-a898-1585-946f-f412c709c91b) - Created
+[0m10:44:57.675302 [debug] [MainThread]: SQL status: OK in 22.940 seconds
+[0m10:44:57.679294 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f13bae-a898-1585-946f-f412c709c91b, command-id=01f13bae-a98c-179c-8c51-6fae01c87042) - Closing
+[0m10:44:58.313905 [debug] [MainThread]: On debug: Close
+[0m10:44:58.315901 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f13bae-a898-1585-946f-f412c709c91b) - Closing
+[0m10:44:58.622021 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:44:58.625017 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:44:58.627022 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\avina\Downloads\Avinash_DBT_Tutorial\dbt_project.yml> not found
+
+[0m10:44:58.630017 [debug] [MainThread]: Command `dbt debug` failed at 10:44:58.630017 after 41.62 seconds
+[0m10:44:58.631016 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BFDFB64B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BFDD125A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B89C38830>]}
+[0m10:44:58.633016 [debug] [MainThread]: Flushing usage events
+[0m10:45:00.365748 [debug] [MainThread]: An error was encountered while trying to flush usage events
+{"data":{"log_version":3,"version":"=2.0.0-preview.171"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019dae1d-d236-7410-a577-6d80503f762c","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.171","name":"MainReportVersion","pid":1112,"thread":"tokio-rt-worker","ts":"2026-04-21T03:38:03.335975Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\avina\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019dae1d-d236-7410-a577-6d80503f762c","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":1112,"thread":"tokio-rt-worker","ts":"2026-04-21T03:38:03.336070Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019dae1d-d236-7410-a577-6d80503f762c","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":1112,"thread":"tokio-rt-worker","ts":"2026-04-21T03:38:03.371561Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019dae1d-d236-7410-a577-6d80503f762c","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":1112,"thread":"tokio-rt-worker","ts":"2026-04-21T03:38:03.375489Z"}}
+{"data":{"completed_at":"2026-04-21T03:38:05.147017Z","elapsed":1.843325138092041,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019dae1d-d236-7410-a577-6d80503f762c","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [1.8s]","name":"CommandCompleted","pid":1112,"thread":"tokio-rt-worker","ts":"2026-04-21T03:38:05.156802Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.171"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019db3ba-2e93-7533-9f42-43d852f35f3a","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.171","name":"MainReportVersion","pid":6772,"thread":"tokio-rt-worker","ts":"2026-04-22T05:46:56.656750Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\avina\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019db3ba-2e93-7533-9f42-43d852f35f3a","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":6772,"thread":"tokio-rt-worker","ts":"2026-04-22T05:46:56.657217Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019db3ba-2e93-7533-9f42-43d852f35f3a","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":6772,"thread":"tokio-rt-worker","ts":"2026-04-22T05:46:56.684909Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019db3ba-2e93-7533-9f42-43d852f35f3a","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":6772,"thread":"tokio-rt-worker","ts":"2026-04-22T05:46:56.687405Z"}}
+{"data":{"completed_at":"2026-04-22T05:46:58.507432Z","elapsed":1.851678729057312,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019db3ba-2e93-7533-9f42-43d852f35f3a","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [1.9s]","name":"CommandCompleted","pid":6772,"thread":"tokio-rt-worker","ts":"2026-04-22T05:46:58.508989Z"}}
